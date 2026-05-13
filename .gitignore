@@ -1,0 +1,7 @@
+setup-adobe.html
+SPE-Funnel-Product-Spec.md
+url list.xlsx
+convert-to-docx.ps1
+*.docx
+.DS_Store
+Thumbs.db
